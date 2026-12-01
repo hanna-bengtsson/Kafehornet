@@ -2,60 +2,105 @@
 <html lang="sv">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Start-Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
       <h1>Kafé Hörnet</h1>
       <nav>
-        <a href="startindex.html">Start</a>
-        <a href="meny.html">Meny</a>
-        <a href="boka.html">Boka bord</a>
+        <a href="startindex.html" class="navmeny">Start</a>
+        <a href="meny.html" class="navmeny">Meny</a>
+        <a href="boka.html" class="navmeny">Boka bord</a>
       </nav>
     </header>
     <main>
-      <section>
-        <h2>Fika som på farmors tid</h2>
-       <img src="cafe3.jpg" alt="Bild på utsidan av Kafé Hörnet">
-       <p> </p>Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
-          hörn som alltid är ledigt för dig.
-        </p>
-        <p>Välkommen in</p>
-       <p><button><a href="boka.html">Boka bord</a></button></p>
+      <section class="fikafarmor">
+        <div class="barnfikafarmor">
+          <h2>Fika som på farmors tid</h2>
+          <p>
+            Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
+            hörn som alltid är ledigt för dig.
+          </p>
+          <p>Välkommen in.</p>
+          <span a href="boka.html" class="button">Boka bord</a> </span>
+        </div>
+
+        <div class="barnfikafarmor">
+          <img src="cafe6.jpg" alt="Bild på utsidan av Kafé-Hörnet" />
+        </div>
       </section>
+
       <section>
         <h3>Veckans favoriter</h3>
-        <img src="kanelbulle.jpg" alt="kanelbulle med pärlsocker på">       
-        <h4>Kanelbulle</h4>
-        <p>Kardemumma i degen, pärlsocker på toppen. Bakad kl 06.30</p>
-        <p>38 kr</p>
-        <img src="latte.jpg" alt="latte med skummad mjölk som ett hjärta"> 
-        <h4>Latte</h4>
-        <p>Dubbel espresso och skummad mjölk. Havremjölk utan exxtra kostnad.</p>
-        <p>49 kr</p>
-        <img src="tomatsoppa1.jpg" alt="tomatsoppa med basilika, mozzarella och bröd">
-        <h4>Dagens soppa</h4>
-        <p>Just nu: rostad tomatsoppa med surdegsbröd och örtölja.</p>
-        <p>115 kr</p>
+        <div class="veckansfavoriter">
+          <div class="kort1">
+            <img src="kanelbulle.jpg" alt="kanelbulle med pärlsocker på" />
+            <div class="textruta">
+              <h4>Kanelbulle</h4>
+              <p>Kardemumma i degen, pärlsocker på toppen. Bakad kl 06.30.</p>
+              <p><em>38 kr</em></p>
+            </div>
+          </div>
+
+          <div class="kort1">
+            <img src="latte.jpg" alt="latte med skummad mjölk som ett hjärta" />
+            <div class="textruta">
+              <h4>Latte</h4>
+              <p>
+                Dubbel espresso och skummad mjölk. Havremjölk utan extra
+                kostnad.
+              </p>
+              <p><em>49 kr</em></p>
+            </div>
+          </div>
+
+          <div class="kort1">
+            <img
+              src="tomatsoppa1.jpg"
+              alt="tomatsoppa med basilika, mozzarella och bröd"
+            />
+            <div class="textruta">
+              <h4>Dagens soppa</h4>
+              <p>Just nu: rostad tomatsoppa med surdegsbröd och örtölja.</p>
+              <p><em>115 kr</em></p>
+            </div>
+          </div>
+        </div>
       </section>
+
       <section>
-        <h3>Öppet just nu</h3>
-        <p>Vi har öppet måndag-fredag 07.30-18.00 och helger 09.00-17.00. Du hittar oss på hörngatan 12, två minuter från Mariatorget.</p>
-        <p>Se hela menyn</p>
+        <div class="card2">
+          <h3>Öppet just nu</h3>
+          <p>
+            Vi har öppet måndag-fredag 07.30-18.00 och helger 09.00-17.00. Du
+            hittar oss på hörngatan 12, två minuter från Mariatorget.
+          </p>
+          <a href="meny.html">Se hela menyn </a>
+        </div>
       </section>
     </main>
     <footer>
       <section>
-        <h4>Hitta hit</h4>
-        <p>Hörngatan 12, 118 65 Stockholm.</p>
-        <p>Två minuter från Mariatorgets tunnelbana.</p>
-        <p>Kafé Hörnet 2026</p>
-        <h4>Öppetider</h4>
-        <p>Måndag-fredag 07.30-18.00</p>
-        <p>Lördag-söndag 09.00-17.00</p>
-        <h4>Kontakt</h4>
-        <p>hej@kafehornet.example</p>
-        <p>08-123 456 78</p>
+        <div>
+          <h4>Hitta hit</h4>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
+          <p>©Kafé Hörnet 2026</p>
+        </div>
+
+        <div>
+          <h4>Öppetider</h4>
+          <p>Måndag-fredag 07.30-18.00</p>
+          <p>Lördag-söndag 09.00-17.00</p>
+        </div>
+
+        <div>
+          <h4>Kontakt</h4>
+          <a href="email"> hej@kafehornet.example</a>
+          <p>08-123 456 78</p>
+        </div>
       </section>
     </footer>
   </body>

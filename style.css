@@ -1,0 +1,288 @@
+/*Kafé Hörnet: färger och typsnitt
+bakgrundsfärg: #FBF7F2 
+textfärg: #2B2118 (mörkbrun) (KLAR!)
+accent (knappar, länkar, priser): #B5502B (terrakotta) 
+Accent mörk (hover): #8F3E20
+Grön (etiketter, bekräftelse): #5E7F5A
+Ljus ruta: #F1E8DC
+Kort: vit med 1 px ram #E6DCCF, hörnradie 12 px
+Fel: #C0392B
+Rubriker: Georgia, serif (KLAR!)
+Brödtext: system-ui / Helvetica / Arial, 18 px, radavstånd 1,6 (KLAR!)
+Max innehållsbredd: 1100 px, centrerad, 24 px marginal i sidled (KLAR!)
+Knapp: accentfärg, vit text, 12 px / 24 px padding, hörnradie 8 px (KLAR!)
+Brytpunkt mobil: under 700 px
+*/
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Helvetica, Arial, serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #2b2118;
+  background-color: #fbf7f2;
+  margin: 0;
+}
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+h1 {
+  font-size: 18px;
+  font-weight: 100;
+}
+
+a,
+button,
+em {
+  color: #b5502b;
+}
+a:hover,
+nav:hover,
+em:hover {
+  color: #8f3e20;
+}
+
+button:hover, 
+.button:hover {
+  background-color: #8f3e20;
+  color: #ffffff;
+}
+
+.card2 {
+  background-color: #f1e8dc;
+  padding: 12px 24px;
+  border: 1px #e6dccf;
+  border-radius: 12px;
+  margin: 40px 0;
+  width: 100%;
+  padding-bottom: 40px;
+}
+
+.button {
+  padding: 12px 24px;
+  color: #ffffff;
+  background-color: #b5502b;
+  border-radius: 8px;
+  text-decoration: none;
+  font: inherit;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px max(48px, calc((100% - 1100px) / 2 + 24px));
+  border-bottom: 1px solid #f1e8dc;
+  margin-bottom: 40px;
+}
+
+nav a {
+  display: block;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+.navmeny {
+  color: #2b2118;
+  text-decoration: none;
+}
+.navmeny:hover {
+  text-decoration: underline #b5502b;
+  color: #2b2118;
+}
+
+.menyknappar {
+  width: auto;
+  min-width: 70px;
+  height: 45px;
+  padding: 8px 16px;
+  text-align: center;
+  color: #2b2118;
+  background-color: #ffffff;
+  border-radius: 40px;
+  cursor: pointer;
+}
+.menyknappar:hover {
+  background-color: black;
+  color: #ffffff;
+}
+
+footer h4,
+footer p {
+  margin: 0;
+}
+
+footer section {
+  display: flex;
+  gap: 24px;
+  margin-top: 100px;
+  padding: 16px 24px;
+  background-color: #f1e8dc;
+}
+
+footer section div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.vegansk {
+  width: 100px;
+  padding: 2px 8px 8px 8px;
+  color: #ffffff;
+  background-color: #5e7f5a;
+  text-align: center;
+  border: 1px;
+  border-radius: 20px;
+  font-weight: 100;
+}
+
+.fikafarmor {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+.barnfikafarmor {
+  flex: 1;
+  min-width: 0;
+}
+.fikafarmor img {
+  width: 100%;
+  object-fit: cover;
+  height: 400px;
+  display: block;
+  max-width: 100%;
+}
+
+.veckansfavoriter {
+  display: flex;
+  align-items: stretch;
+  padding: 16px 0;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.kort1 {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.kort1 img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.textruta {
+  display: block;
+  padding: 12px 24px;
+  flex: 1;
+  color: #2b2118;
+}
+
+.prisrad {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #f1e8dc;
+  align-items: center;
+}
+
+input,
+textarea {
+  width: 100%;
+  font: inherit;
+  border-radius: 8px;
+  border: 2px solid #f1e8dc;
+}
+
+label {
+  font-weight: bold;
+}
+
+.bokningslayout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.bokningslayout .card2 {
+  width: auto;
+  margin: 0;
+}
+
+.stortext {
+  font-size: 1.5rem;
+}
+.text-size-button {
+  background-color: #ffffff;
+  color: black;
+  font-size: 18px;
+  border: 2px solid #b5502b;
+  border-radius: 8px;
+  padding: 10px 12px;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: georgia, serif;
+}
+
+.text-size-button:hover {
+  background-color: white;
+  color: #b5502b;
+  text-decoration: underline;
+}
+
+/* Mobilversion */
+@media (max-width: 700px) {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .fikafarmor {
+    flex-direction: column;
+  }
+
+  .veckansfavoriter {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  footer section {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* Bokningssidan */
+  .bokningslayout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .bokningslayout .card2 {
+    margin: 0;
+  }
+}
